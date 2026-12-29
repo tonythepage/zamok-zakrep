@@ -1,5 +1,5 @@
 {
- "offset": 678607964,
+ "offset": 678607969,
  "posts": {
   "2959": {
    "mid": "2959",
@@ -1574,6 +1574,36 @@
    "status": "new",
    "msgs": {
     "2121460208": 168
+   }
+  },
+  "3084": {
+   "mid": "3084",
+   "u": "https://t.me/c/2212790688/3084",
+   "group": null,
+   "t": "Пост от 28.12",
+   "d": "28.12.26",
+   "iso": "2026-12-28",
+   "ts": 1798485420,
+   "kind": "video_note",
+   "excerpt": "",
+   "status": "new",
+   "msgs": {
+    "2121460208": 169
+   }
+  },
+  "3085": {
+   "mid": "3085",
+   "u": "https://t.me/c/2212790688/3085",
+   "group": null,
+   "t": "https://riftline-duel.flowingcurry64.chatgpt.site/",
+   "d": "29.12.26",
+   "iso": "2026-12-29",
+   "ts": 1798492666,
+   "kind": "voice",
+   "excerpt": "https://riftline-duel.flowingcurry64.chatgpt.site/",
+   "status": "new",
+   "msgs": {
+    "2121460208": 170
    }
   }
  }
